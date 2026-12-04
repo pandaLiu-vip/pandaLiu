@@ -8,6 +8,6 @@
   "Topic": "desktopPet/messages",
   "PrivateTopic": "desktopPet/messages/${CLIENT_ID}",
   "ClientId": "${CLIENT_ID}",
-  "QoS": 0,
+  "QoS": 1,
   "UseTls": false
 }
