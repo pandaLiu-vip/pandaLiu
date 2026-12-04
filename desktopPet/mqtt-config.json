@@ -4,7 +4,7 @@
   "Host": "mqtt.wowule.com",
   "Port": 1883,
   "Username": "panda_liu",
-  "Password": "${MQTT_PASSWORD}",
+  "Password": "v1.efSejbWtQaW6oIJ+0gogcJia/S/nB53qQaCuIV74g7h4VOhuUxvopRt5gw==",
   "Topic": "desktopPet/messages",
   "PrivateTopic": "desktopPet/messages/${CLIENT_ID}",
   "ClientId": "${CLIENT_ID}",
