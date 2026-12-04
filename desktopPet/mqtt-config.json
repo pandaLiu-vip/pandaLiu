@@ -1,0 +1,13 @@
+{
+  "AllowLocalOverride": false,
+  "Enabled": true,
+  "Host": "mqtt.wowule.com",
+  "Port": 1883,
+  "Username": "panda_liu",
+  "Password": "${MQTT_PASSWORD}",
+  "Topic": "desktopPet/messages",
+  "PrivateTopic": "desktopPet/messages/${CLIENT_ID}",
+  "ClientId": "${CLIENT_ID}",
+  "QoS": 0,
+  "UseTls": false
+}
