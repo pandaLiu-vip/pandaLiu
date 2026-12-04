@@ -9,5 +9,7 @@
   "PrivateTopic": "desktopPet/messages/${CLIENT_ID}",
   "ClientId": "${CLIENT_ID}",
   "QoS": 1,
-  "UseTls": false
+  "UseTls": false,
+  "phrase": "PandaLiu",
+  "auth": "cD6zdAfKF40Tq03SS+8m4A=="
 }
