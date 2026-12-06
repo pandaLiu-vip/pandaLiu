@@ -1,0 +1,474 @@
+{
+  "grammar": [
+    {
+      "id": "grammar-be",
+      "title": "be 动词与主语",
+      "prompt": "I ____ ready to play.",
+      "translation": "我准备好开始玩了。",
+      "options": [
+        "am",
+        "is",
+        "are"
+      ],
+      "explanation": "一般现在时中，I 搭配 am，单数第三人称搭配 is，you 和复数搭配 are。",
+      "sentence": "I am ready to play."
+    },
+    {
+      "id": "grammar-plural",
+      "title": "不规则名词复数",
+      "prompt": "Two ____ are waiting outside.",
+      "translation": "两个孩子在外面等。",
+      "options": [
+        "children",
+        "child",
+        "childs"
+      ],
+      "explanation": "child 的复数是 children。two 后用复数。",
+      "sentence": "Two children are waiting outside."
+    },
+    {
+      "id": "grammar-article",
+      "title": "a 与 an",
+      "prompt": "She packed ____ umbrella.",
+      "translation": "她带了一把伞。",
+      "options": [
+        "an",
+        "a",
+        "many"
+      ],
+      "explanation": "a 和 an 取决于下一个单词开头的声音。umbrella 以元音开头，用 an。",
+      "sentence": "She packed an umbrella."
+    },
+    {
+      "id": "grammar-third-person",
+      "title": "一般现在时",
+      "prompt": "Mia ____ to school every day.",
+      "translation": "米娅每天步行去上学。",
+      "options": [
+        "walks",
+        "walk",
+        "walking"
+      ],
+      "explanation": "一般现在时表示习惯。主语是第三人称单数时，walk 变为 walks。",
+      "sentence": "Mia walks to school every day."
+    },
+    {
+      "id": "grammar-do-question",
+      "title": "一般疑问句",
+      "prompt": "____ your brother live here?",
+      "translation": "你哥哥住在这里吗？",
+      "options": [
+        "Does",
+        "Do",
+        "Is"
+      ],
+      "explanation": "一般现在时中，第三人称单数用 Does 提问，后面的实义动词用原形 live。",
+      "sentence": "Does your brother live here?"
+    },
+    {
+      "id": "grammar-present-progressive",
+      "title": "现在进行时",
+      "prompt": "Look! The dog is ____ across the lawn.",
+      "translation": "快看！狗正在跑过草坪。",
+      "options": [
+        "running",
+        "runs",
+        "ran"
+      ],
+      "explanation": "be + 动词的 -ing 形式表示正在进行的动作。run 要双写 n 再加 -ing。",
+      "sentence": "Look! The dog is running across the lawn."
+    },
+    {
+      "id": "grammar-past",
+      "title": "一般过去时",
+      "prompt": "We ____ the museum yesterday.",
+      "translation": "我们昨天参观了博物馆。",
+      "options": [
+        "visited",
+        "visit",
+        "visiting"
+      ],
+      "explanation": "yesterday 表示已结束的过去时间。visit 的一般过去式为 visited。",
+      "sentence": "We visited the museum yesterday."
+    },
+    {
+      "id": "grammar-past-negative",
+      "title": "过去时的否定",
+      "prompt": "I didn't ____ the message last night.",
+      "translation": "我昨晚没看到那条消息。",
+      "options": [
+        "see",
+        "saw",
+        "seen"
+      ],
+      "explanation": "didn't 已经表示过去，后面的实义动词用原形 see。",
+      "sentence": "I didn't see the message last night."
+    },
+    {
+      "id": "grammar-countable",
+      "title": "much 与 many",
+      "prompt": "How ____ water do we need?",
+      "translation": "我们需要多少水？",
+      "options": [
+        "much",
+        "many",
+        "few"
+      ],
+      "explanation": "water 在此处是不可数名词，用 how much 提问。可数名词复数用 how many。",
+      "sentence": "How much water do we need?"
+    },
+    {
+      "id": "grammar-there-be",
+      "title": "there be 句型",
+      "prompt": "There ____ three books on the table.",
+      "translation": "桌上有三本书。",
+      "options": [
+        "are",
+        "is",
+        "has"
+      ],
+      "explanation": "there be 表示某处有某物。这里的名词 three books 是复数，所以用 are。",
+      "sentence": "There are three books on the table."
+    },
+    {
+      "id": "grammar-comparative",
+      "title": "比较级",
+      "prompt": "This box is ____ than that one.",
+      "translation": "这个箱子比那个轻。",
+      "options": [
+        "lighter",
+        "lightest",
+        "light"
+      ],
+      "explanation": "用比较级 + than 来比较两者。light 的比较级是 lighter。",
+      "sentence": "This box is lighter than that one."
+    },
+    {
+      "id": "grammar-modal",
+      "title": "情态动词",
+      "prompt": "You should ____ a jacket tonight.",
+      "translation": "你今晚应该穿件夹克。",
+      "options": [
+        "wear",
+        "wears",
+        "wearing"
+      ],
+      "explanation": "should 等情态动词后接动词原形。",
+      "sentence": "You should wear a jacket tonight."
+    },
+    {
+      "id": "grammar-time",
+      "title": "时间介词",
+      "prompt": "The train leaves ____ 7:30.",
+      "translation": "火车七点半发车。",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "explanation": "具体钟点用 at，星期和具体日期通常用 on，月份或年份通常用 in。",
+      "sentence": "The train leaves at 7:30."
+    },
+    {
+      "id": "grammar-present-perfect",
+      "title": "现在完成时",
+      "prompt": "She has ____ here since 2020.",
+      "translation": "她从 2020 年起一直住在这里。",
+      "options": [
+        "lived",
+        "live",
+        "lives"
+      ],
+      "explanation": "has + 过去分词构成现在完成时。since 2020 给出持续到现在的起点。",
+      "sentence": "She has lived here since 2020."
+    },
+    {
+      "id": "grammar-passive",
+      "title": "被动语态",
+      "prompt": "This bridge was ____ in 1998.",
+      "translation": "这座桥建于 1998 年。",
+      "options": [
+        "built",
+        "build",
+        "building"
+      ],
+      "explanation": "一般过去时的被动语态用 was/were + 过去分词。build 的过去分词是 built。",
+      "sentence": "This bridge was built in 1998."
+    },
+    {
+      "id": "grammar-condition",
+      "title": "真实条件句",
+      "prompt": "If it rains tomorrow, we ____ stay at home.",
+      "translation": "如果明天下雨，我们就待在家。",
+      "options": [
+        "will",
+        "have",
+        "did"
+      ],
+      "explanation": "谈论可能发生的未来情况时，if 从句常用一般现在时，主句可用 will + 动词原形。",
+      "sentence": "If it rains tomorrow, we will stay at home."
+    }
+  ],
+  "collocations": [
+    {
+      "id": "collocations-decision",
+      "title": "make a decision",
+      "prompt": "We need to ____ a decision by Friday.",
+      "translation": "我们得在周五前作出决定。",
+      "options": [
+        "make",
+        "do",
+        "take up"
+      ],
+      "explanation": "make a decision 表示作出决定。",
+      "sentence": "We need to make a decision by Friday."
+    },
+    {
+      "id": "collocations-homework",
+      "title": "do homework",
+      "prompt": "I ____ my homework after dinner.",
+      "translation": "我晚饭后做作业。",
+      "options": [
+        "do",
+        "make",
+        "take"
+      ],
+      "explanation": "do homework 表示做作业。",
+      "sentence": "I do my homework after dinner."
+    },
+    {
+      "id": "collocations-attention",
+      "title": "pay attention to",
+      "prompt": "Please pay attention ____ the instructions.",
+      "translation": "请留意说明。",
+      "options": [
+        "to",
+        "on",
+        "at"
+      ],
+      "explanation": "pay attention to 后接需要留意的事物。",
+      "sentence": "Please pay attention to the instructions."
+    },
+    {
+      "id": "collocations-rain",
+      "title": "heavy rain",
+      "prompt": "The match was canceled because of the ____ rain.",
+      "translation": "比赛因大雨取消了。",
+      "options": [
+        "heavy",
+        "tall",
+        "deep"
+      ],
+      "explanation": "形容雨势大，常说 heavy rain。",
+      "sentence": "The match was canceled because of the heavy rain."
+    },
+    {
+      "id": "collocations-photo",
+      "title": "take a photo",
+      "prompt": "Could you ____ a photo of us?",
+      "translation": "你能给我们拍张照吗？",
+      "options": [
+        "take",
+        "do",
+        "get up"
+      ],
+      "explanation": "take a photo of someone 表示给某人拍照。",
+      "sentence": "Could you take a photo of us?"
+    },
+    {
+      "id": "collocations-bus",
+      "title": "catch a bus",
+      "prompt": "Hurry up! We have to ____ the last bus.",
+      "translation": "快点！我们得赶上末班公交。",
+      "options": [
+        "catch",
+        "hold",
+        "keep"
+      ],
+      "explanation": "catch a bus 表示赶上或搭乘一班公交。",
+      "sentence": "Hurry up! We have to catch the last bus."
+    },
+    {
+      "id": "collocations-coffee",
+      "title": "strong coffee",
+      "prompt": "I prefer ____ coffee in the morning.",
+      "translation": "我早上更喜欢喝浓咖啡。",
+      "options": [
+        "strong",
+        "hard",
+        "high"
+      ],
+      "explanation": "strong coffee 是浓咖啡。可以用 strong 形容咖啡或茶的味道浓。",
+      "sentence": "I prefer strong coffee in the morning."
+    },
+    {
+      "id": "collocations-afraid",
+      "title": "be afraid of",
+      "prompt": "Many children are afraid ____ the dark.",
+      "translation": "很多孩子怕黑。",
+      "options": [
+        "of",
+        "to",
+        "on"
+      ],
+      "explanation": "be afraid of 后接名词或动名词。",
+      "sentence": "Many children are afraid of the dark."
+    },
+    {
+      "id": "collocations-depend",
+      "title": "depend on",
+      "prompt": "The picnic depends ____ the weather.",
+      "translation": "野餐是否成行取决于天气。",
+      "options": [
+        "on",
+        "with",
+        "for"
+      ],
+      "explanation": "depend on 表示取决于或依赖。",
+      "sentence": "The picnic depends on the weather."
+    },
+    {
+      "id": "collocations-ready",
+      "title": "get ready for",
+      "prompt": "We're getting ready ____ the trip.",
+      "translation": "我们在为旅行做准备。",
+      "options": [
+        "for",
+        "at",
+        "of"
+      ],
+      "explanation": "get ready for 后接名词。接动词时可以用 get ready to do something。",
+      "sentence": "We're getting ready for the trip."
+    },
+    {
+      "id": "collocations-appointment",
+      "title": "make an appointment",
+      "prompt": "I'd like to make an appointment ____ the dentist.",
+      "translation": "我想预约牙医。",
+      "options": [
+        "with",
+        "to",
+        "of"
+      ],
+      "explanation": "make an appointment with someone 表示和某人约定见面的时间。",
+      "sentence": "I'd like to make an appointment with the dentist."
+    },
+    {
+      "id": "collocations-mistake",
+      "title": "make a mistake",
+      "prompt": "Don't worry if you ____ a mistake.",
+      "translation": "如果犯错，别担心。",
+      "options": [
+        "make",
+        "do",
+        "take"
+      ],
+      "explanation": "make a mistake 表示犯错。",
+      "sentence": "Don't worry if you make a mistake."
+    },
+    {
+      "id": "collocations-break",
+      "title": "take a break",
+      "prompt": "Let's ____ a short break after this round.",
+      "translation": "这局结束后我们短暂休息一下。",
+      "options": [
+        "take",
+        "do",
+        "keep"
+      ],
+      "explanation": "take a break 表示休息一会儿。",
+      "sentence": "Let's take a short break after this round."
+    },
+    {
+      "id": "collocations-interested",
+      "title": "be interested in",
+      "prompt": "I'm interested ____ learning English.",
+      "translation": "我对学英语感兴趣。",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "explanation": "be interested in 后接名词或动名词。",
+      "sentence": "I'm interested in learning English."
+    },
+    {
+      "id": "collocations-keep",
+      "title": "keep in touch",
+      "prompt": "Let's keep ____ touch after you move.",
+      "translation": "你搬走后我们保持联系吧。",
+      "options": [
+        "in",
+        "on",
+        "at"
+      ],
+      "explanation": "keep in touch 表示保持联系。",
+      "sentence": "Let's keep in touch after you move."
+    },
+    {
+      "id": "collocations-advice",
+      "title": "give advice",
+      "prompt": "Can you ____ me some advice on planting tomatoes?",
+      "translation": "你能给我一些种番茄的建议吗？",
+      "options": [
+        "give",
+        "make",
+        "tell"
+      ],
+      "explanation": "give someone advice 表示给某人建议。advice 是不可数名词。",
+      "sentence": "Can you give me some advice on planting tomatoes?"
+    },
+    {
+      "id": "collocations-promise",
+      "title": "keep a promise",
+      "prompt": "She always ____ her promises.",
+      "translation": "她总是信守承诺。",
+      "options": [
+        "keeps",
+        "does",
+        "holds"
+      ],
+      "explanation": "keep a promise 表示信守承诺。make a promise 表示作出承诺。",
+      "sentence": "She always keeps her promises."
+    },
+    {
+      "id": "collocations-forward",
+      "title": "look forward to",
+      "prompt": "I look forward to ____ you again.",
+      "translation": "我期待再次见到你。",
+      "options": [
+        "seeing",
+        "see",
+        "saw"
+      ],
+      "explanation": "look forward to 中的 to 是介词，后接名词或动名词。",
+      "sentence": "I look forward to seeing you again."
+    },
+    {
+      "id": "collocations-proud",
+      "title": "be proud of",
+      "prompt": "I'm proud ____ what we did together.",
+      "translation": "我为我们一起做成的事感到自豪。",
+      "options": [
+        "of",
+        "at",
+        "from"
+      ],
+      "explanation": "be proud of 表示为某人或某事感到自豪。",
+      "sentence": "I'm proud of what we did together."
+    },
+    {
+      "id": "collocations-turn",
+      "title": "take turns",
+      "prompt": "Let's take ____ watering the plants.",
+      "translation": "我们轮流给植物浇水吧。",
+      "options": [
+        "turns",
+        "parts",
+        "places"
+      ],
+      "explanation": "take turns doing something 表示轮流做某事。",
+      "sentence": "Let's take turns watering the plants."
+    }
+  ]
+}

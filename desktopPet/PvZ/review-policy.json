@@ -1,0 +1,11 @@
+{
+  "wrongAnswerRetryMinutes": 5,
+  "reviewIntervalsDaysByLevel": [1, 1, 3, 7, 14, 30],
+  "masteredFromLevel": 3,
+  "maxLevel": 5,
+  "advancedPromotion": {
+    "fromLevel": 2,
+    "minimumSuccessfulDays": 3,
+    "minimumDaysSinceFirstSuccess": 7
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "firstQuestionDelaySeconds": 8,
+  "followingQuestionDelaySeconds": 40,
+  "battleTopics": ["words", "sentence", "grammar", "collocations"]
+}

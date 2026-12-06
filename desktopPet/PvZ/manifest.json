@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "questionPolicy": "question-policy.json",
+  "reviewPolicy": "review-policy.json",
+  "learningContent": {
+    "vocabulary": "learning/vocabulary.json",
+    "lessons": "learning/lessons.json",
+    "ipaExamples": "learning/ipa-examples.tsv"
+  },
+  "gameRules": "game-rules.json"
+}

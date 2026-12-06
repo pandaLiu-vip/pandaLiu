@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/skywind3000/ECDICT",
+  "commit": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
+  "csvSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
+  "license": "MIT; see licenses/ECDICT-MIT.txt",
+  "originalWords": 1077,
+  "addedWords": 7123,
+  "totalWords": 8200,
+  "addedByStage": {
+    "2": 1923,
+    "3": 2000,
+    "4": 3200
+  },
+  "cumulativeByStage": [
+    1077,
+    3000,
+    5000,
+    8200
+  ],
+  "frequencyRankRange": [
+    20,
+    9500
+  ],
+  "selection": "Lowercase alphabetic headwords with Chinese meanings, dictionary/exam tags and BNC or frq frequency; sorted by best available rank, then spelling. Inflections pointing to a base form, named entities and excessively long definitions are omitted. Original 1077 entries remain unchanged. Stage and CEFR references are learning directions, not certified levels. Definitions are automatically condensed to at most two parts of speech and three senses each; not individually reviewed."
+}
