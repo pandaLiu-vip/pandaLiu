@@ -1,0 +1,22 @@
+{
+    "games":  [
+                  {
+                      "id":  "island-fishing",
+                      "name":  "我只是想钓鱼 · 海洋群岛",
+                      "version":  "0.1.0",
+                      "iconUrl":  "icons/island-fishing.png",
+                      "packageUrl":  "packages/island-fishing-0.1.0.zip",
+                      "packageSha256":  "d7ca809ebbb847e2dc7a271d5f5e4ba4ec1318efba38f7bd7a5259611ff2028c",
+                      "packageBytes":  1429089
+                  },
+                  {
+                      "id":  "plants-vs-zombies",
+                      "name":  "植物大战僵尸",
+                      "version":  "1.0.0",
+                      "iconUrl":  "icons/plants-vs-zombies.ico",
+                      "packageUrl":  "packages/plants-vs-zombies-1.0.0.zip",
+                      "packageSha256":  "74d2365d8f83c01d19af5610f0e282e8a7db46633003e3cc6835666b75fcb2fb",
+                      "packageBytes":  31931330
+                  }
+              ]
+}
