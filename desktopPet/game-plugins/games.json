@@ -16,7 +16,29 @@
                       "iconUrl":  "icons/plants-vs-zombies.ico",
                       "packageUrl":  "packages/plants-vs-zombies-1.0.0.zip",
                       "packageSha256":  "74d2365d8f83c01d19af5610f0e282e8a7db46633003e3cc6835666b75fcb2fb",
-                      "packageBytes":  31931330
+                      "packageBytes":  31931330,
+                      "packageParts":  [
+                                           {
+                                               "url":  "packages/plants-vs-zombies-1.0.0.zip.001",
+                                               "bytes":  8000000,
+                                               "sha256":  "47e145264cf451881d5adb85cd84ec79c869c751fc1b56a4f2747ddef0c6b64e"
+                                           },
+                                           {
+                                               "url":  "packages/plants-vs-zombies-1.0.0.zip.002",
+                                               "bytes":  8000000,
+                                               "sha256":  "2db1be1b03d4a44abc7c14e7588cf4c277b82bb4a19db8b6767fbf112b26e38e"
+                                           },
+                                           {
+                                               "url":  "packages/plants-vs-zombies-1.0.0.zip.003",
+                                               "bytes":  8000000,
+                                               "sha256":  "4343d0f50e9aa481ecd97d3381962023cffb9e0e6ac3f5cbef1159ffa63d995c"
+                                           },
+                                           {
+                                               "url":  "packages/plants-vs-zombies-1.0.0.zip.004",
+                                               "bytes":  7931330,
+                                               "sha256":  "72068cbbf25ebf278853314d43bff8cf6440f0e275e8c1a3014a8383d5b8a000"
+                                           }
+                                       ]
                   }
               ]
 }
