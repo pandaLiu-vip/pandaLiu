@@ -14,7 +14,7 @@
       "name": "植物大战僵尸",
       "version": "1.2.0",
       "iconUrl": "icons/plants-vs-zombies.ico",
-      "packageUrl": "packages/plants-vs-zombies-1.2.0.zip",
+      "packageUrl": "packages/1.2.0/plants-vs-zombies-1.2.0.zip",
       "packageSha256": "1375c916eadbdebea8875ba117a9822025b4cc91f40a7419c091bd4d343f4dd5",
       "packageBytes": 31982322,
       "packageParts": [
