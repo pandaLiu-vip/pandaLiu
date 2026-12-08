@@ -12,31 +12,31 @@
     {
       "id": "plants-vs-zombies",
       "name": "植物大战僵尸",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "iconUrl": "icons/plants-vs-zombies.ico",
-      "packageUrl": "packages/0.1.0/plants-vs-zombies-1.1.0.zip",
-      "packageSha256": "7ce0c463b75873f17e623cbc74c738ef3a6638ab84d737894cd7e82e615a0eee",
-      "packageBytes": 31981460,
+      "packageUrl": "packages/plants-vs-zombies-1.2.0.zip",
+      "packageSha256": "1375c916eadbdebea8875ba117a9822025b4cc91f40a7419c091bd4d343f4dd5",
+      "packageBytes": 31982322,
       "packageParts": [
         {
-          "url": "packages/1.1.0/plants-vs-zombies-1.1.0.zip.001",
+          "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.001",
           "bytes": 8000000,
-          "sha256": "992018a50af2865ce8232a4a3ecebce49c12d4be78fda16a02e4d74cf8191f50"
+          "sha256": "ac02bf3dcb9bce1ea4c3238b634aab5b28bbf183c751551546bec34cc7fbd77c"
         },
         {
-          "url": "packages/1.1.0/plants-vs-zombies-1.1.0.zip.002",
+          "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.002",
           "bytes": 8000000,
           "sha256": "11d0e049c32fa5a0be1954d2c51ab9338199899cb847a3a268b2b80123ce7a84"
         },
         {
-          "url": "packages/1.1.0/plants-vs-zombies-1.1.0.zip.003",
+          "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.003",
           "bytes": 8000000,
           "sha256": "84fd4c7c4c072e6708d3c13d481bad19f2bd9bcc67744f04d85dfcdaf78257eb"
         },
         {
-          "url": "packages/1.1.0/plants-vs-zombies-1.1.0.zip.004",
-          "bytes": 7981460,
-          "sha256": "d26120910dfb35c1fc783b0b683a9a1c39be144296b6f907d6bf1244105487c0"
+          "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.004",
+          "bytes": 7982322,
+          "sha256": "a4d2015a372e1729b3ea508b12f628468fae6d89a87f9944731a6d7ca62d42ca"
         }
       ]
     }
