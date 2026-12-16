@@ -47,9 +47,9 @@
       "category": "动作",
       "description": "守卫基地，体验 1985 年原版和 Tank 1990 修改版，支持本地双人。",
       "iconUrl": "icons/tank-battle.png",
-      "packageUrl": "packages/1.0.0/tank-battle-1.0.0.zip",
-      "packageSha256": "2e36414c37ee2de38ac40b3d81926ce44780bcbaf76e3a34f4a152a4d6baa556",
-      "packageBytes": 2461815
+      "packageUrl": "packages/1.0.1/tank-battle-1.0.1.zip",
+      "packageSha256": "b49dc625fc2282a0cff01d8771f3435c714b5d26a17e560a236618803fcb8d15",
+      "packageBytes": 2363155
     }
   ]
 }
