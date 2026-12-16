@@ -3,11 +3,11 @@
     {
       "id": "island-fishing",
       "name": "我只是想钓鱼 · 海洋群岛",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "iconUrl": "icons/island-fishing.png",
-      "packageUrl": "packages/0.1.0/island-fishing-0.1.0.zip",
-      "packageSha256": "d7ca809ebbb847e2dc7a271d5f5e4ba4ec1318efba38f7bd7a5259611ff2028c",
-      "packageBytes": 1429089
+      "packageUrl": "packages/0.1.1/island-fishing-0.1.1.zip",
+      "packageSha256": "eb717bf0da8e80ed56386dcb3b13719a6804a203893ef03ade5313a36f884feb",
+      "packageBytes": 1432840
     },
     {
       "id": "plants-vs-zombies",
@@ -15,8 +15,8 @@
       "version": "1.2.0",
       "iconUrl": "icons/plants-vs-zombies.ico",
       "packageUrl": "packages/1.2.0/plants-vs-zombies-1.2.0.zip",
-      "packageSha256": "1375c916eadbdebea8875ba117a9822025b4cc91f40a7419c091bd4d343f4dd5",
-      "packageBytes": 31982322,
+      "packageSha256": "c40b7b3cbcbd872dfb51c562a8be3a1e3bab7b13a6200f712a955d45cb9d579f",
+      "packageBytes": 31982344,
       "packageParts": [
         {
           "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.001",
@@ -35,8 +35,8 @@
         },
         {
           "url": "packages/1.2.0/plants-vs-zombies-1.2.0.zip.004",
-          "bytes": 7982322,
-          "sha256": "a4d2015a372e1729b3ea508b12f628468fae6d89a87f9944731a6d7ca62d42ca"
+          "bytes": 7982344,
+          "sha256": "13995f2515f8fcc27bc52b9c2b90c36248e9698e26267d08b21983f637169e19"
         }
       ]
     }
