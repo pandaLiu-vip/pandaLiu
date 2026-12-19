@@ -18,36 +18,36 @@
       "id": "plants-vs-zombies",
       "name": "植物大战僵尸",
       "nameEn": "Plants vs. Zombies",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "category": "策略",
       "categoryEn": "Strategy",
       "description": "种下植物，守住花园，抵御一波波僵尸。",
       "descriptionEn": "Grow plants to defend your garden against waves of zombies.",
       "featured": true,
       "iconUrl": "icons/plants-vs-zombies.ico",
-      "packageUrl": "packages/plants-vs-zombies-1.2.2.zip",
-      "packageSha256": "bd82ae3710417b060ae933ccc266119af3f366c2c2ac3b51853279897ebf6373",
-      "packageBytes": 31984593,
+      "packageUrl": "packages/plants-vs-zombies-1.2.3.zip",
+      "packageSha256": "22a922c599f1a6ecaebd3f7632493f41f361a5b2ee9c8bfcdaae8b481c03af01",
+      "packageBytes": 31984911,
       "packageParts": [
         {
-          "url": "packages/plants-vs-zombies-1.2.2.zip.001",
+          "url": "packages/plants-vs-zombies-1.2.3.zip.001",
           "bytes": 8000000,
-          "sha256": "b0b197df85fb4bf479e3f7bace00ef0d9948bf789bfe59c6a0af0b81a1e05d24"
+          "sha256": "c11004cad221198dfa743d804c32dc0bbfd70227d976da385c484d1d17b3bb3c"
         },
         {
-          "url": "packages/plants-vs-zombies-1.2.2.zip.002",
+          "url": "packages/plants-vs-zombies-1.2.3.zip.002",
           "bytes": 8000000,
           "sha256": "11d0e049c32fa5a0be1954d2c51ab9338199899cb847a3a268b2b80123ce7a84"
         },
         {
-          "url": "packages/plants-vs-zombies-1.2.2.zip.003",
+          "url": "packages/plants-vs-zombies-1.2.3.zip.003",
           "bytes": 8000000,
           "sha256": "84fd4c7c4c072e6708d3c13d481bad19f2bd9bcc67744f04d85dfcdaf78257eb"
         },
         {
-          "url": "packages/plants-vs-zombies-1.2.2.zip.004",
-          "bytes": 7984593,
-          "sha256": "d3ea8decaae17bade5de020009fdf41a40bd61c82d65010bad1a9b5b3cd5f3b0"
+          "url": "packages/plants-vs-zombies-1.2.3.zip.004",
+          "bytes": 7984911,
+          "sha256": "cbadf956b52296980d4355bc3cb017ef33d27b4c852b992bc491e37635c04729"
         }
       ]
     },
