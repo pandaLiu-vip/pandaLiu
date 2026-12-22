@@ -1,20 +1,6 @@
 {
   "games": [
     {
-      "id": "island-fishing",
-      "name": "我只是想钓鱼 · 海洋群岛",
-      "nameEn": "I Just Want to Fish · Ocean Islands",
-      "version": "0.1.2",
-      "category": "休闲",
-      "categoryEn": "Casual",
-      "description": "探索海洋群岛，收集不同水域的鱼种。",
-      "descriptionEn": "Explore the Ocean Islands and catch fish in different waters.",
-      "iconUrl": "icons/island-fishing.png",
-      "packageUrl": "packages/island-fishing-0.1.2.zip",
-      "packageSha256": "0265c408fa3d2687151080d0585775009487637c6f00ceb3a5779529299b72c7",
-      "packageBytes": 1432918
-    },
-    {
       "id": "plants-vs-zombies",
       "name": "植物大战僵尸",
       "nameEn": "Plants vs. Zombies",
@@ -50,6 +36,34 @@
           "sha256": "cbadf956b52296980d4355bc3cb017ef33d27b4c852b992bc491e37635c04729"
         }
       ]
+    },
+    {
+      "id": "island-fishing",
+      "name": "我只是想钓鱼 · 海洋群岛",
+      "nameEn": "I Just Want to Fish · Ocean Islands",
+      "version": "0.1.2",
+      "category": "休闲",
+      "categoryEn": "Casual",
+      "description": "探索海洋群岛，收集不同水域的鱼种。",
+      "descriptionEn": "Explore the Ocean Islands and catch fish in different waters.",
+      "iconUrl": "icons/island-fishing.png",
+      "packageUrl": "packages/island-fishing-0.1.2.zip",
+      "packageSha256": "0265c408fa3d2687151080d0585775009487637c6f00ceb3a5779529299b72c7",
+      "packageBytes": 1432918
+    },
+    {
+      "id": "fish-joy",
+      "name": "捕鱼达人",
+      "nameEn": "Fish Joy",
+      "version": "1.0.0",
+      "category": "休闲",
+      "categoryEn": "Casual",
+      "description": "瞄准鱼群发射渔网，捕到鱼就能赚金币。",
+      "descriptionEn": "Aim at schools of fish and catch them to earn coins.",
+      "iconUrl": "icons/fish-joy.png",
+      "packageUrl": "packages/fish-joy-1.0.0.zip",
+      "packageSha256": "3f7f37ad58aa535b7ba2a1473072e085fe2c3c73690e57fd75760262717d947b",
+      "packageBytes": 2027228
     },
     {
       "id": "tank-battle",
