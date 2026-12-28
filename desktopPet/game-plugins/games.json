@@ -1,8 +1,39 @@
 {
   "games": [
-    {
+      {
+      "id": "english-plants-vs-zombies",
+      "name": "英语植物大战僵尸",
+      "nameEn": "English Plants vs. Zombies",
+      "version": "1.2.0",
+      "category": "学习",
+      "categoryEn": "Learning",
+      "description": "在守护草坪的同时练习英语词汇、听力和表达。",
+      "descriptionEn": "Practice English vocabulary, listening, and expression while defending the lawn.",
+      "iconUrl": "icons/english-plants-vs-zombies.ico",
+      "packageUrl": "packages/english-plants-vs-zombies-1.2.0.zip",
+      "packageSha256": "931ef13196090e66d1c5218edb183c5d126926f5fe5f51e4fdd0fd97e69042de",
+      "packageBytes": 18003783,
+      "packageParts": [
+        {
+          "url": "packages/english-plants-vs-zombies-1.2.0.zip.001",
+          "bytes": 8000000,
+          "sha256": "b2ee4c78e7f42c8afc0c16358579cedf46b1e821557485a9a8628fe0e72bba81"
+        },
+        {
+          "url": "packages/english-plants-vs-zombies-1.2.0.zip.002",
+          "bytes": 8000000,
+          "sha256": "f0d1e82882e1929b31d1a7a24f710bff3efbd3b078b122d07b7ba883b08ce937"
+        },
+        {
+          "url": "packages/english-plants-vs-zombies-1.2.0.zip.003",
+          "bytes": 2003783,
+          "sha256": "d3f17338eb858a5665a8f99238de7092175880b5a3e29399888ce8aa34f0c308"
+        }
+      ]
+    },
+	{
       "id": "plants-vs-zombies",
-      "name": "植物大战僵尸",
+      "name": "原版植物大战僵尸",
       "nameEn": "Plants vs. Zombies",
       "version": "1.2.3",
       "category": "策略",
